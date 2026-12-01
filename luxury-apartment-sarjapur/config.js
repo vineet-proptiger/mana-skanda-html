@@ -29,7 +29,7 @@ window.PROPTIGER_URL = "https://www.proptiger.com/data/v1/entity/enquiry";
 // ===============================================================
 // 3. Domain & URLs (Change only DOMAIN_NAME - automatically applies everywhere)
 // ===============================================================
-window.DOMAIN_NAME = "https://manaskandatherightlife.co.in";
+window.DOMAIN_NAME = "https://manaskandatherightlife.co.in/luxury-apartment-sarjapur";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 

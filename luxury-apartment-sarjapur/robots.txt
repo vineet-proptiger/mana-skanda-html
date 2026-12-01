@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manaskandatherightlife.co.in/sitemap.xml
+Sitemap: https://manaskandatherightlife.co.in/luxury-apartment-sarjapur/sitemap.xml
