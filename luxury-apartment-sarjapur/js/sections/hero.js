@@ -6,7 +6,7 @@
 
 window.HERO_DATA = {
   // Headings & Labels
-  statusBadge: "100+ Acre Township",
+  statusBadge: "New Launch",
   projectName: "THE RIGHT LIFE BY MANA GROUP",
   subtitle: "SARJAPUR ROAD, BANGALORE EAST",
   developer: "Mana Skanda",
