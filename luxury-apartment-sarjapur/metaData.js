@@ -8,11 +8,11 @@
 
 window.META_DATA = {
   // 1. Primary Page Title & Description
-  title: "Mana Skanda The Right Life | 2 & 4 BHK Luxury Residences in Sarjapur Road, Bangalore East",
+  title: "Mana Skanda The Right Life | 2,3 & 4 BHK Luxury Residences in Sarjapur Road, Bangalore East",
   description:
     "Embrace The Right Life by Mana Skanda, where each dawn brings promise and every dusk contentment in Sarjapur Road, Bangalore East. Luxurious housing units with world-class amenities.",
   keywords:
-    "Mana Skanda The Right Life, Mana The Right Life, Mana Skanda Sarjapur Road, 2 BHK Apartments Sarjapur Road, 4 BHK Luxury Residences Bangalore East",
+    "Mana Skanda The Right Life, Mana The Right Life, Mana Skanda Sarjapur Road, 2,3 BHK Apartments Sarjapur Road, 4 BHK Luxury Residences Bangalore East",
 
   // 2. Social Media Sharing Card (WhatsApp, Facebook, Twitter, LinkedIn)
   shareImage: "images/hero/banner1.webp",

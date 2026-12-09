@@ -7,24 +7,25 @@
 window.HERO_DATA = {
   // Headings & Labels
   statusBadge: "New Launch",
-  projectName: "THE RIGHT LIFE BY MANA GROUP",
-  subtitle: "SARJAPUR ROAD, BANGALORE EAST",
-  developer: "Mana Skanda",
-  pricePrefix: "2 & 4 BHK LUXURY RESIDENCES — Price Starts",
+  projectName: "Mana Beach Themed Residences",
+  subtitle: "Sarjapur-Varthur Road, Bangalore",
+  developer: "NeoBuild developer",
+  pricePrefix: "Luxury 2,3 & 4 BHK Apartments From",
   priceValue: "₹ 1.4 Cr*",
-  leafIcon: "images/hero/leaf-bg.png",
+  leafIcon: "/images/hero/leaf-bg.png",
 
   // CTA Button Text
-  buttonText1: "Download Brochure",
-  buttonText2: "Get Details",
+  buttonText1: "Get A Callback",
+  buttonText2: "Book Site Visit",
 
   // Bullets / USPs (distinct from Overview stats)
   bullets: [
-    "A 100+ Acre Township on Whitefield–Sarjapur Road",
-    "Five Provinces. One Integrated Township.",
-    "Live the Right Life. No EMI for 3 Years.",
-    "3.5 Lakh Sq. Ft. of Clubhouse Spaces",
-    "6.5-Acre World-Class Game Centre"
+      "Bangalore’s Largest Integrated Township Experiences",
+      "100+ Acre Child-Centric Township on Sarjapur Road",
+      "Your Right Life Begins with the Right Payment Plan.",
+      "6.5 Acres of Sports Arena with Running Track",
+      "3.5 Lakh Sq. Ft. of Clubhouse Spaces"
+    
   ],
 
   // Banners

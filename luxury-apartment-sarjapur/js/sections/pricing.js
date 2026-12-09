@@ -26,19 +26,19 @@ window.PRICING_DATA = {
     },
     {
       type: "3 BHK Residences",
-      soldOut: true,
+      soldOut:false,
       subtitle: "LUXURY RESIDENCES",
       tagline: "Spacious Family Living",
       size: "On Request",
-      price: "Sold Out",
+      price: "On Request",
       priceSub: "Status",
-      btnText: "SOLD OUT",
+      btnText: "GET DETAILS",
       features: [
         "Abundant natural light & ventilation",
         "World-class fittings & finishes",
         "Schools merely a whisper away"
       ],
-      isPopular: false
+      isPopular: true
     },
     {
       type: "4 BHK Residences",
@@ -54,7 +54,7 @@ window.PRICING_DATA = {
         "Panoramic skyline & green views",
         "Ultimate privacy & sophistication"
       ],
-      isPopular: true
+      isPopular:false
     }
   ]
 };

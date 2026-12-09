@@ -17,8 +17,13 @@ window.FLOORPLAN_DATA = {
       buttonText: "Download<br/>Floor Plans"
     },
     {
+      title: "3 BHK Residences",
+      image: "images/masterplan/3bhk.webp",
+      buttonText: "Download<br/>Floor Plans"
+    },
+    {
       title: "4 BHK Residences",
-      image: "images/masterplan/4.5bhk.webp",
+      image: "images/masterplan/4bhk.webp",
       buttonText: "Download<br/>Floor Plans"
     }
   ]

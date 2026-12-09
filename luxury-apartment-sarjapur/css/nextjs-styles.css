@@ -1396,7 +1396,7 @@ nav.fixed {
           font-size: clamp(18px, 2.5vw, 32px);
           font-weight: 600;
           color: #fff;
-          text-transform: uppercase;
+          /*text-transform: uppercase;*/
           letter-spacing: 0.03em;
           line-height: 1.08;
           margin: 0 0 6px;

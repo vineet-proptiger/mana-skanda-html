@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+
+    <title></title>
+
+    <!-- Google Tag Manager Setup --> 
+    <script>
+      window.dataLayer = window.dataLayer || [];
+    </script>
+
+    <!-- Core Configurations & Meta Engines -->
+    <script src="config.js?v=7.0"></script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer',window.GTM_ID || 'GTM-575H8R87');</script>
+    <!-- End Google Tag Manager -->
+    <script src="formMeta.js?v=3.0"></script>
+    <script src="metaData.js?v=2.0"></script>
+
+    <!-- Fonts: Open Sans, Cormorant Garamond, Montserrat (Jost), Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- AOS (Animate On Scroll) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    />
+
+    <!-- Tailwind CSS (Play CDN configured to match tailwind.config.js) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                DEFAULT: "#CD9E4B",
+                light: "#DFB362",
+                dark: "#A67D37",
+                bg: "rgba(205, 158, 75, 0.1)",
+              },
+              primary: {
+                DEFAULT: "#072B4A",
+                light: "#0C3E69",
+                dark: "#031E36",
+              },
+              dark: {
+                DEFAULT: "#111111",
+                mid: "#222B26",
+              },
+              light: {
+                DEFAULT: "#ffffff",
+                muted: "#EFE4CD",
+              },
+              "text-mid": "#505F56",
+              "text-light": "#7E8E84",
+            },
+            fontFamily: {
+              sans: ["Open Sans", "sans-serif"],
+              serif: ["Cormorant Garamond", "serif"],
+              jost: ["Montserrat", "sans-serif"],
+              poppins: ["Poppins", "sans-serif"],
+            },
+            boxShadow: {
+              "brand-sm": "0 2px 8px rgba(110,148,42,0.08)",
+              "brand-md": "0 8px 24px rgba(110,148,42,0.14)",
+              "brand-lg": "0 20px 48px rgba(110,148,42,0.18)",
+              card: "0 4px 20px rgba(0,0,0,0.07)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Exact Stylesheets from Next.js Project -->
+    <link rel="stylesheet" href="css/nextjs-styles.css?v=4.0" />
+    <link rel="stylesheet" href="css/form.css?v=4.0" />
+  </head>
+  <body class="relative min-h-screen bg-white">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-575H8R87"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- ─────────────────────────────────────────────────────────────
+         1. NAVBAR (Exact component from Navbar.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <div id="mainNavbar" class="header_style2">
+      <div class="container-fluid">
+        <ul class="header_navigation2">
+          <li class="nav-item"><a href="#overview">Overview</a></li>
+          <li class="nav-item"><a href="#highlights">Highlights</a></li>
+          <li class="nav-item"><a href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a href="#amenities">Amenities</a></li>
+          
+          <li class="navbar-logo">
+            <a href="#" class="navbar-brand">
+              <img src="images/logo/Logo.png" alt="" class="nav-logo" />
+            </a>
+          </li>
+          
+          <li class="nav-item"><a href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a href="#masterplan">Floor Plan</a></li>
+          <li class="nav-item"><a href="#location">Location</a></li>
+          <li class="nav-item">
+            <a href="tel:9718344024" class="phone-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              9718344024
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Hamburger Menu Trigger (Mobile) -->
+      <div class="mob_nav_trigger" id="mobNavTrigger">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </div>
+    </div>
+
+    <!-- Fullscreen Popup Menu (for mobile or sticky state) -->
+    <div class="popup_menu" id="popupMenu">
+      <div class="overlay" id="popupOverlay"></div>
+      <div class="close_btn" id="popupClose">
+        <span>Close</span> <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </div>
+      <div class="menu_container">
+        <ul>
+          <li><a href="#overview" class="popup-link">Overview</a></li>
+          <li><a href="#highlights" class="popup-link">Highlights</a></li>
+          <li><a href="#gallery" class="popup-link">Gallery</a></li>
+          <li><a href="#amenities" class="popup-link">Amenities</a></li>
+          <li><a href="#pricing" class="popup-link">Pricing</a></li>
+          <li><a href="#masterplan" class="popup-link">Floor Plan</a></li>
+          <li><a href="#location" class="popup-link">Location</a></li>
+          <li style="margin-top: 40px;">
+            <a href="tel:9718344024" style="color: #CD9E4B; font-size: 20px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-right: 8px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              9718344024
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         2. HERO SECTION (Exact from Hero.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section class="hero-container" id="hero">
+      
+      <!-- Responsive Image Carousel (All Devices) -->
+      <div class="hero-slider-wrapper grid">
+        <!-- Slide 0 -->
+        <div class="slide-layer active" id="heroSlide0" style="grid-area: 1 / 1 / 2 / 2;">
+          <div class="desktop-img-wrapper w-full h-full">
+            <img
+              src="images/hero/banner1.webp"
+              alt=""
+              class="hero-image desktop-hero-image"
+            />
+          </div>
+          <div class="mobile-img-wrapper w-full h-full">
+            <img
+              src="images/hero/smDevice1.webp"
+              alt=""
+              class="hero-image mobile-hero-image"
+            />
+          </div>
+        </div>
+
+        <!-- Slide 1 -->
+        <div class="slide-layer" id="heroSlide1" style="grid-area: 1 / 1 / 2 / 2;">
+          <div class="desktop-img-wrapper w-full h-full">
+            <img
+              src="images/hero/banner2.webp"
+              alt=""
+              class="hero-image desktop-hero-image"
+            />
+          </div>
+          <div class="mobile-img-wrapper w-full h-full">
+            <img
+              src="images/hero/smDevice2.webp"
+              alt=""
+              class="hero-image mobile-hero-image"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Dark overlay for text legibility -->
+      <div class="hero-overlay"></div>
+
+      <!-- Content overlay -->
+      <div class="hero-content w-full">
+
+        <!-- Mobile Luxury Pre-Launch Pill -->
+        <div class="hero-mobile-pill"></div>
+
+        <!-- Main Heading -->
+        <h1 class="hero-title">
+          <span class="hero-title-badge"></span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-subtitle">
+          <span
+            class="hero-subtitle-badge"
+            style="font-size: 0.9em; font-weight: 600; text-transform: none; display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px;"
+          >
+            <span class="hero-location-text" style="display: inline-flex; align-items: center; gap: 6px;"><span></span></span>
+
+            <span class="hero-subtitle-sep" style="opacity: 0.5; margin: 0 2px;">•</span>
+
+            <span
+              class="hero-by-dev"
+              style="display: inline-flex; align-items: center; padding: 2px 11px; border-radius: 20px; background: rgba(255, 255, 255, 0.18); border: 1px solid rgba(255, 255, 255, 0.35); color: #ffffff; font-weight: 700; letter-spacing: 0.02em; font-size: 0.92em;"
+            ></span>
+          </span>
+        </p>
+
+        <!-- Bullet Points with Backdrop Layer -->
+        <div class="hero-bullets" style="margin-bottom: 16px; display: flex; flex-direction: column; gap: 6px;"></div>
+
+        <!-- Price Line -->
+        <p class="hero-price-line w-full text-center lg:text-left" style="margin-bottom: 0px;">
+          <span class="hero-price-title whitespace-nowrap"></span>
+          <span class="hero-price-badge mt-2 lg:mt-0 lg:ml-3">
+            <img 
+              src="images/hero/leaf-bg.png" 
+              alt="Leaf" 
+              class="hero-price-leaf" 
+            />
+            <span class="hero-price-amt"></span>
+          </span>
+        </p>
+
+        <!-- CTA Row -->
+        <div class="hero-cta-row" style="margin-top: 16px;">
+          <button
+            type="button"
+            onclick="openEnquireModal()"
+            class="btn-gold-outline hero-btn-one hero-btn-pill"
+            style="font-size: 14px; padding: 11px 24px; font-weight: 700; text-transform: none; cursor: pointer; display: inline-block;"
+          ></button>
+
+          <button
+            type="button"
+            onclick="openEnquireModal()"
+            class="btn-brand hero-btn-pill"
+            style="font-size: 12px; padding: 11px 22px; text-transform: uppercase;"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span class="hero-btn-two-text"></span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         3. OVERVIEW SECTION (Exact from Overview.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section id="overview" class="box-border py-[70px] relative bg-[#F8F9FA] overflow-hidden">
+      <div class="container mx-auto px-4 sm:px-8 max-w-[1300px] relative z-10">
+        
+        <!-- Section Header - Spanning across top -->
+        <div class="mb-6 sm:mb-8" data-aos="fade-up" data-aos-duration="1000">
+          <h2 class="overview-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 6px;"></h2>
+          <!-- Decorative Line -->
+          <div class="flex items-center justify-start mt-1 mb-3">
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+          </div>
+          <h3 class="overview-sub text-[16px] sm:text-[18px] md:text-[22px] font-medium tracking-wide text-gray-600" style="font-family: var(--font-jost), Montserrat, sans-serif;"></h3>
+        </div>
+
+        <div class="flex flex-col lg:flex-row items-stretch gap-6 lg:gap-8">
+          
+          <!-- Left Side: Dark Blue Box (Paragraph + Info Boxes) -->
+          <div class="w-full lg:w-7/12 flex flex-col" data-aos="fade-up" data-aos-duration="1000">
+            <div 
+              class="relative p-6 sm:p-8 rounded-2xl shadow-[0_12px_36px_rgba(7,43,74,0.22)] overflow-hidden flex-1 flex flex-col justify-between" 
+              style="background: linear-gradient(145deg, #072B4A 0%, #031E36 100%); border: 1px solid #CD9E4B;"
+            >
+              <div>
+                <p class="overview-desc" style="font-size: 15.5px; font-family: 'Poppins', sans-serif; color: #FFFFFF; text-align: justify; line-height: 1.85; margin: 0;"></p>
+              </div>
+
+              <!-- 4 Info Boxes -->
+              <div id="overviewStatsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5 sm:mt-6 pt-5 border-t border-[#CD9E4B]/20"></div>
+            </div>
+          </div>
+
+          <!-- Right Side: Elevation Image -->
+          <div class="w-full lg:w-5/12 flex flex-col" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+            <div class="image_caption_wrap relative overflow-hidden rounded-2xl shadow-lg border border-[#CD9E4B]/20 bg-white aspect-square lg:aspect-auto lg:flex-1 lg:min-h-[480px]">
+              <img
+                src="images/about/about.webp"
+                alt=""
+                class="overview-img absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-700 hover:scale-105"
+              />
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         4. GALLERY SECTION (Exact Bento Grid from CarouselSection.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section 
+      id="gallery" 
+      class="relative"
+      style="scroll-margin-top: 80px; padding: 56px 0 84px 0; background: #F4EFE3; color: #121212; font-family: 'Montserrat', sans-serif; box-sizing: border-box; overflow: hidden;"
+    >
+      <div class="container mx-auto px-4 md:px-8 max-w-[1200px]">
+
+        <!-- Section Header -->
+        <div class="text-center mb-10 md:mb-12" data-aos="fade-up" data-aos-duration="1000">
+          <h2
+            class="gallery-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider mx-auto text-gray-900"
+            style="font-family: var(--font-jost), Montserrat, sans-serif;"
+          ></h2>
+          <!-- Decorative Line -->
+          <div class="flex items-center justify-center mt-4 mb-3">
+            <div class="w-16 h-[1.5px] bg-[#CD9E4B]"></div>
+            <div class="w-2.5 h-2.5 rounded-full bg-[#CD9E4B] mx-3"></div>
+            <div class="w-16 h-[1.5px] bg-[#CD9E4B]"></div>
+          </div>
+        </div>
+
+        <!-- Mobile Stacked Grid (Gallery only) -->
+        <div class="block md:hidden">
+          <div id="galleryMobileGrid" class="flex flex-col gap-4"></div>
+        </div>
+
+        <!-- Desktop Architectural Bento Grid (Gallery only) -->
+        <div class="hidden md:block">
+          <div id="galleryBentoGrid" class="grid grid-cols-12 gap-4 lg:gap-5"></div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         5. AMENITIES SECTION (Exact Carousel from CarouselSection.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section 
+      id="amenities" 
+      class="relative"
+      style="scroll-margin-top: 80px; padding: 56px 0 84px 0; background: linear-gradient(180deg, #021422 0%, #072B4A 50%, #031E36 100%); color: #ffffff; font-family: 'Montserrat', sans-serif; box-sizing: border-box; overflow: hidden;"
+    >
+      <!-- Ambient Luxury Deep Glow Orbs -->
+      <div class="absolute -top-32 -right-32 w-[500px] h-[500px] rounded-full bg-[#CD9E4B]/20 blur-[110px] pointer-events-none"></div>
+      <div class="absolute -bottom-32 -left-32 w-[500px] h-[500px] rounded-full bg-[#072B4A]/40 blur-[110px] pointer-events-none"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[750px] h-[380px] rounded-full bg-[#DFB362]/10 blur-[100px] pointer-events-none"></div>
+
+      <div class="container mx-auto px-4 md:px-8 max-w-[1200px] relative z-10">
+
+        <!-- Section Header -->
+        <div class="text-center mb-10 md:mb-12" data-aos="fade-up" data-aos-duration="1000">
+          <h2
+            class="amenities-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider mx-auto text-white"
+            style="font-family: var(--font-jost), Montserrat, sans-serif; text-shadow: 0 2px 16px rgba(0,0,0,0.6);"
+          ></h2>
+          <!-- Decorative Line -->
+          <div class="flex items-center justify-center mt-4 mb-3">
+            <div class="w-16 h-[1.5px] bg-[#DFB362]/70"></div>
+            <div class="w-2.5 h-2.5 rounded-full bg-[#DFB362] mx-3 ring-4 ring-[#DFB362]/25"></div>
+            <div class="w-16 h-[1.5px] bg-[#DFB362]/70"></div>
+          </div>
+        </div>
+
+        <!-- Amenities Slider Track -->
+        <div class="relative w-full overflow-hidden rounded-lg amenities-carousel-box">
+          <style>
+            .amenities-carousel-box { --slide-w: 100%; }
+            @media (min-width: 768px) { .amenities-carousel-box { --slide-w: 65%; } }
+          </style>
+
+          <div 
+            id="amenitiesSlideTrack"
+            class="flex w-full transition-transform duration-700 ease-in-out"
+            style="transform: translateX(0px); will-change: transform; gap: 16px;"
+          ></div>
+        </div>
+
+        <!-- Bottom Arrows -->
+        <div class="flex items-center gap-3 mt-6 ml-2">
+          <button 
+            type="button"
+            onclick="slideAmenities(-1)" 
+            class="flex items-center justify-center w-10 h-10 rounded-full transition-colors border border-white/30 text-white hover:bg-[#CD9E4B] hover:border-[#CD9E4B] cursor-pointer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          </button>
+          <button 
+            type="button"
+            onclick="slideAmenities(1)" 
+            class="flex items-center justify-center w-10 h-10 rounded-full transition-colors border border-white/30 text-white hover:bg-[#CD9E4B] hover:border-[#CD9E4B] cursor-pointer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         6. PRICING SECTION (Exact from Pricing.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section
+      id="pricing"
+      class="py-16 sm:py-24 px-4 md:px-8 relative overflow-hidden bg-[#F4EFE3]"
+    >
+      <!-- Background ambient lighting -->
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[350px] bg-gradient-to-b from-[#F4EFE3]/70 to-transparent blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-5xl mx-auto relative z-10">
+        
+        <!-- Section Header -->
+        <div class="relative text-center mb-14 md:mb-18" data-aos="fade-up" data-aos-duration="1000"> 
+          <h2
+            class="pricing-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-gray-900"
+            style="font-family: var(--font-jost), Montserrat, sans-serif;"
+          ></h2>
+          
+          <!-- Decorative Line -->
+          <div class="flex items-center justify-center mt-4 mb-3">
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+          </div>
+        </div>
+
+        <!-- Minimalist Arch Pedestal Cards Grid -->
+        <div id="pricingGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7 max-w-[1260px] mx-auto items-stretch justify-items-center"></div>
+
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         7. HIGHLIGHTS SECTION (Exact from Highlights.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section 
+      id="highlights" 
+      class="about_us py-10 relative bg-fixed bg-cover bg-center" 
+      style="background-image: url('images/highlights/highlight.webp');"
+    >
+      <div class="container-fluid max-w-[1300px] mx-auto relative z-10 py-6 px-4 sm:px-6 lg:px-8">
+        <h2 
+          class="highlights-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-[#CD9E4B] text-center" 
+          data-aos="fade-up" 
+          data-aos-duration="1000"
+          style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 10px;"
+        ></h2>
+        <!-- Decorative Line -->
+        <div class="flex items-center justify-center mt-3 mb-8" data-aos="fade-up" data-aos-duration="1000">
+          <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+          <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+          <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+        </div>
+        
+        <!-- 6 Highlights Cards -->
+        <div id="highlightsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6"></div>
+      </div>
+      <style>
+        @keyframes float {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-8px); }
+        }
+      </style>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         8. LOCATION SECTION (Exact from Location.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section 
+      id="location" 
+      style="padding: 36px 0 56px; background-image: url('images/highlights/highlight.webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"
+    >
+      <div class="container mx-auto px-4 md:px-8 max-w-[1200px]">
+
+        <!-- Section Header -->
+        <div style="margin-bottom: 50px; text-align: center;" data-aos="fade-down" data-aos-duration="1000">
+          <h2
+            class="location-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-[#CD9E4B] text-center"
+            style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 12px;"
+          ></h2>
+          <!-- Decorative Line -->
+          <div class="flex items-center justify-center mt-3 mb-2">
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+          </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+
+          <!-- RIGHT — Architectural Transit Line Card -->
+          <div class="w-full lg:w-[46%] lg:order-2" data-aos="fade-left" data-aos-duration="1000">
+            <div 
+              class="p-3.5 sm:p-5 lg:px-6 lg:py-[18px] rounded-2xl bg-white border border-[#CD9E4B] shadow-[0_12px_32px_rgba(0,2,66,0.12)] flex flex-col h-full justify-between"
+            >
+              <div>
+                <!-- Header Title & Origin Badge -->
+                <div class="flex flex-wrap items-center justify-between gap-y-2 gap-x-3 pb-2.5 mb-3.5 border-b-2 border-[#CD9E4B]">
+                  <h3 
+                    class="text-[14.5px] sm:text-[17px] font-bold text-[#1A2024] tracking-wide uppercase flex items-center gap-1.5 sm:gap-2 m-0"
+                    style="font-family: var(--font-jost);"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#072B4A" stroke-width="2" class="shrink-0"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span class="location-subtitle"></span>
+                  </h3>
+                  <span class="location-origin text-[11px] font-bold text-[#072B4A] bg-[#F4EFE3] px-2.5 py-0.5 rounded-full border border-[#072B4A]/30 whitespace-nowrap shrink-0 inline-flex items-center gap-1 shadow-2xs"></span>
+                </div>
+
+                <!-- Vertical Transit Spine -->
+                <div id="locationLandmarksList" class="relative pl-6 flex flex-col justify-between py-1"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- LEFT — Location Aerial Map -->
+          <div class="w-full lg:flex-1 lg:order-1 flex flex-col justify-center" data-aos="fade-right" data-aos-duration="1000">
+            <div style="overflow: hidden; border: 1px solid #CD9E4B; border-radius: 16px; width: 100%; height: 100%; position: relative; background: #072B4A; box-shadow: 0 12px 32px rgba(7, 43, 74, 0.22); display: flex; align-items: center; justify-content: center; min-height: 400px;">
+              <iframe 
+                src="" 
+                style="width: 100%; height: 100%; min-height: 400px; border: 0; display: block;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+              <div style="position: absolute; bottom: 16px; left: 16px; z-index: 10; background: var(--color-gold, #CD9E4B); opacity: 0.95; backdrop-filter: blur(6px); border-radius: 8px; padding: 6px 14px; display: flex; align-items: center; gap: 6px; pointer-events: none; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3"></circle></svg>
+                <span class="location-map-badge" style="color: #fff; font-size: 12px; font-family: var(--font-jost); font-weight: 700; letter-spacing: 0.04em;"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         9. MASTER & FLOOR PLAN SECTION (Exact from MasterPlan.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section id="masterplan" class="relative py-20 bg-[#F8F9FA] overflow-hidden">
+      <div class="container mx-auto px-4 relative z-10">
+        
+        <div class="mb-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+          <h2
+            class="masterplan-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-gray-900 mb-4"
+            style="font-family: var(--font-jost), Montserrat, sans-serif;"
+          ></h2>
+          <!-- Decorative Line -->
+          <div class="flex items-center justify-center mt-2 mb-8">
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+          </div>
+
+          <!-- Tabs -->
+          <div class="flex justify-center items-center">
+            <button 
+              type="button"
+              id="tabBtnFloor"
+              onclick="switchPlanTab('floor')"
+              class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-[#072B4A] text-white"
+            ></button>
+            <button 
+              type="button"
+              id="tabBtnMaster"
+              onclick="switchPlanTab('master')"
+              class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-transparent text-[#072B4A]"
+            ></button>
+          </div>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="max-w-[1100px] mx-auto">
+          
+          <!-- Master Plan Tab (Hidden by default) -->
+          <div id="planContentMaster" style="display: none;" class="w-full max-w-[850px] mx-auto bg-white rounded-md overflow-hidden shadow-[0_5px_15px_rgba(0,0,0,0.1)] p-4 sm:p-5" data-aos="zoom-in" data-aos-duration="1000">
+            <div 
+              data-plan-lightbox
+              onclick="openPlanLightbox('images/masterplan/masterplan.webp', '')"
+              class="cursor-pointer block relative overflow-hidden group bg-[#fdfbf7] rounded border border-gray-100"
+            >
+              <img 
+                src="images/masterplan/masterplan.webp" 
+                alt="Master Plan" 
+                class="w-full h-auto mx-auto transition-all duration-500 filter blur-[6px] group-hover:blur-[3px] group-hover:scale-[1.02]" 
+              />
+              <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-all duration-300 flex items-center justify-center">
+                <span class="opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300 bg-[#072B4A] text-white px-5 py-2.5 rounded-full text-[13px] sm:text-[14px] font-semibold tracking-wider uppercase flex items-center gap-2 shadow-lg">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  Click to View Full Plan
+                </span>
+              </div>
+            </div>
+
+            <!-- Action buttons below the image -->
+            <div class="mt-4 flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                data-plan-lightbox
+                onclick="openPlanLightbox('images/masterplan/masterplan.webp', '')"
+                class="px-5 py-2.5 text-[13px] sm:text-[14px] font-semibold uppercase tracking-wider text-[#072B4A] border border-[#CD9E4B] rounded hover:bg-[#072B4A] hover:text-white transition-colors duration-300 flex items-center gap-2 cursor-pointer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                View Fullscreen
+              </button>
+              <button
+                type="button"
+                onclick="openEnquireModal()"
+                class="bg-[#072B4A] hover:bg-[#CD9E4B] text-white px-5 py-2.5 text-[13px] sm:text-[14px] font-semibold uppercase tracking-wider rounded border border-[#CD9E4B] shadow transition-colors duration-300 flex items-center gap-2 cursor-pointer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                Download Master Plan
+              </button>
+            </div>
+          </div>
+
+          <!-- Floor Plans Tab (Visible by default) -->
+          <div id="planContentFloor">
+            <div id="planFloorGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-[1100px] mx-auto"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         10. ABOUT DEVELOPER & GET IN TOUCH (Exact from AboutDeveloper.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <section 
+      id="developer" 
+      class="py-16 sm:py-20 relative bg-fixed bg-cover bg-center border-b border-gray-100" 
+      style="background-image: url('images/Enquiry/enquiry.webp');"
+    >
+      <div class="container mx-auto px-4 md:px-8 relative z-10">
+        <!-- Section Heading -->
+        <div class="text-center mb-10" data-aos="fade-up">
+          <div class="inline-block px-7 py-4 rounded-2xl bg-black/50 backdrop-blur-[4px] border border-white/15 shadow-[0_10px_30px_rgba(0,0,0,0.45)]">
+            <h2 class="dev-section-heading text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-white mb-2" style="font-family: var(--font-jost), Montserrat, sans-serif;"></h2>
+            <div class="flex items-center justify-center mt-2">
+              <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+              <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+              <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch max-w-6xl mx-auto">
+
+          <!-- Left — Developer Info Card -->
+          <div 
+            class="text-white flex flex-col justify-center p-6 md:p-8 rounded-2xl bg-black/45 backdrop-blur-[3px] border border-white/10 shadow-[0_10px_35px_rgba(0,0,0,0.5)]"
+            data-aos="fade-right"
+            data-aos-duration="1000"
+            data-aos-delay="100"
+          >
+            <h3 class="dev-title text-[18px] sm:text-[24px] md:text-[26px] font-semibold leading-tight uppercase tracking-wider text-white mb-3" style="font-family: var(--font-jost), Montserrat, sans-serif;"></h3>
+            <!-- Decorative Line -->
+            <div class="flex items-center justify-start mt-2 mb-6">
+              <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+              <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+              <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            </div>
+            <p class="dev-desc text-[15.5px] sm:text-[16px] text-white font-normal leading-[1.85] drop-shadow-lg" style="font-family: var(--font-sans); text-shadow: 0 2px 10px rgba(0,0,0,0.5);"></p>
+          </div>
+
+          <!-- Right — Contact Form -->
+          <div 
+            style="background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-radius: 12px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); border: 1px solid rgba(255, 255, 255, 0.4); overflow: hidden; display: flex; flex-direction: column;"
+            data-aos="fade-left"
+            data-aos-duration="1000"
+            data-aos-delay="200"
+          >
+            <!-- Form Header -->
+            <div style="background: linear-gradient(135deg, #072B4A 0%, #031E36 100%); padding: 18px 24px; position: relative; overflow: hidden;">
+              <div style="position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));"></div>
+              <h3 class="dev-card-heading" style="font-family: var(--font-jost); font-weight: 800; font-size: 18px; color: #fff; margin: 0 0 4px; letter-spacing: -0.01em;"></h3>
+              <p class="dev-card-desc" style="font-family: var(--font-sans); font-size: 12px; color: rgba(255,255,255,0.6); margin: 0;"></p>
+            </div>
+
+            <!-- Form Body (Connected to Backend) -->
+            <div style="padding: 24px; flex: 1; display: flex; flex-direction: column;">
+              <form
+                id="developerForm"
+                class="rs-lead-form flex flex-col gap-4"
+                method="POST"
+                action="/submit-lead"
+                data-endpoint="/submit-lead"
+                novalidate
+                onsubmit="return window.RSLeadSubmit ? RSLeadSubmit(this, event) : true;"
+              >
+                <!-- Hidden inputs -->
+                <input type="hidden" name="form_name" value="Developer Section Form" />
+                <input type="hidden" name="recaptcha_token" class="recaptcha_token" />
+                <input type="hidden" name="country" value="india" />
+                <input type="hidden" name="country_code" value="+91" />
+                <input type="hidden" name="utm_source" />
+                <input type="hidden" name="utm_medium" />
+                <input type="hidden" name="utm_campaign" />
+                <input type="hidden" name="utm_term" />
+                <input type="hidden" name="utm_content" />
+                <input type="hidden" name="gclid" />
+                <input type="hidden" name="gbraid" />
+                <input type="hidden" name="wbraid" />
+                <input type="hidden" name="fbclid" />
+                <input type="hidden" name="device" />
+                <input type="hidden" name="referrer" />
+                <input type="hidden" name="Ipaddress" />
+                <input type="hidden" name="landing_page" />
+                <input type="hidden" name="projectId" value="" />
+                <input type="hidden" name="city" value="" />
+                <input type="hidden" name="sheet_name" value="" />
+                <input type="hidden" name="secret" value="" />
+                <input type="hidden" name="projectName" value="" />
+
+                <!-- Honeypot -->
+                <div style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;">
+                  <label>Do not fill this field</label>
+                  <input type="text" name="website" />
+                </div>
+
+                <div>
+                  <label style="display: block; font-size: 11px; font-weight: 700; color: #ffffff; font-family: var(--font-jost); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 5px;">
+                    Full Name <span style="color: #CD9E4B;">*</span>
+                  </label>
+                  <input
+                    name="fullname"
+                    type="text"
+                    required
+                    pattern="^[A-Za-z\s]+$"
+                    placeholder="Enter full name"
+                    class="form-input"
+                    style="font-family: var(--font-sans); width: 100%;"
+                  />
+                </div>
+
+                <div>
+                  <label style="display: block; font-size: 11px; font-weight: 700; color: #ffffff; font-family: var(--font-jost); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 5px;">
+                    Email Address
+                  </label>
+                  <input
+                    name="email"
+                    type="email"
+                    placeholder="Email Id (optional)"
+                    class="form-input"
+                    style="font-family: var(--font-sans); width: 100%;"
+                  />
+                </div>
+
+                <div>
+                  <label style="display: block; font-size: 11px; font-weight: 700; color: #ffffff; font-family: var(--font-jost); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 5px;">
+                    Mobile Number <span style="color: #CD9E4B;">*</span>
+                  </label>
+                  <input
+                    name="phone"
+                    type="tel"
+                    required
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    placeholder="10-digit mobile number"
+                    class="form-input"
+                    style="font-family: var(--font-sans); width: 100%;"
+                  />
+                </div>
+
+                <!-- Validation Status Msg -->
+                <div data-form-message class="text-center font-semibold text-warning" style="font-size: 13px;"></div>
+
+                <label style="display: flex; align-items: flex-start; gap: 8px; cursor: pointer;">
+                  <input type="checkbox" required checked style="accent-color: #CD9E4B; margin-top: 2px; flex-shrink: 0;" />
+                  <span style="font-size: 12px; color: #ffffff; font-family: var(--font-sans); line-height: 1.5;">
+                    I authorize the developer &amp; its representatives to contact me via Email / SMS / WhatsApp / Call.
+                  </span>
+                </label>
+
+                <button
+                  type="submit"
+                  class="w-full py-4 text-sm font-bold tracking-widest uppercase transition-all duration-300 rounded-none flex items-center justify-center gap-2 bg-[#072B4A] text-white border-2 border-[#CD9E4B] hover:bg-[#CD9E4B] hover:border-[#CD9E4B] cursor-pointer"
+                  style="margin-top: 4px;"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                  <span class="dev-submit-text"></span>
+                </button>
+              </form>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         11. FOOTER (Exact from Footer.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <footer 
+      class="relative bg-cover bg-center bg-fixed" 
+      style="background-image: url('images/footer/footer.webp'); color: #fff;"
+    >
+      <div class="relative z-10">
+        <div class="max-w-[860px] mx-auto px-2 sm:px-6 pt-14 pb-8 text-center">
+          <h2 
+            class="footer-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wide mb-2 text-white whitespace-nowrap sm:whitespace-normal" 
+            style="font-family: var(--font-jost);"
+            data-aos="fade-in"
+          ></h2>
+          <p class="footer-subtitle" style="font-size: 13px; color: var(--color-gold); font-family: var(--font-jost); font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px;"></p>
+          <div style="display: flex; justify-content: center; margin-bottom: 24px;">
+            <span style="width: 36px; height: 2.5px; background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light)); border-radius: 2px;"></span>
+          </div>
+          <p class="footer-desc" style="font-size: 15px; color: #fff; font-family: var(--font-poppins), sans-serif; line-height: 1.8; margin-bottom: 24px; text-align: justify;"
+            data-aos="fade-in" data-aos-delay="100"></p>
+          
+          <!-- RERA Block -->
+          <div style="display: inline-block; background: rgba(255,255,255,0.05); padding: 10px 24px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.1);">
+            <span class="footer-rera-label" style="font-family: var(--font-sans); font-size: 14px; color: #aaa;"></span>
+            <strong class="footer-rera-num" style="font-family: var(--font-jost); font-size: 15px; color: #fff; letter-spacing: 0.04em;"></strong>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center sm:justify-between gap-4 py-4 px-6 border-t border-[#222] text-center sm:text-left max-w-[1200px] mx-auto">
+          <p class="footer-copy" style="font-size: 13px; color: #888; font-family: var(--font-sans); margin: 0;"></p>
+          <div class="flex flex-wrap justify-center items-center gap-4 sm:gap-6">
+            <span style="color: #444;">|</span>
+            <a href="privacy-policy.html" style="font-size: 13px; color: var(--color-gold); font-family: var(--font-sans);">
+              Privacy Policy
+            </a>
+          </div>
+        </div>
+
+        <div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px 20px; text-align: center;">
+          <p style="font-size: 10.5px; color: #999; font-family: var(--font-sans); line-height: 1.7; text-align: justify; margin: 0;">
+            <strong style="color: #bbb;">Disclaimer:</strong> <span class="footer-disclaimer-text"></span>
+          </p>
+        </div>
+
+      </div>
+    </footer>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         12. FLOATING VERTICAL ENQUIRE TAB (Desktop Only)
+         ───────────────────────────────────────────────────────────── -->
+    <div 
+      class="hidden lg:flex fixed z-50 cursor-pointer text-white uppercase text-[14px] leading-[20px] font-bold tracking-[0.4px] whitespace-nowrap bg-[#072B4A] items-center justify-center gap-[6px] hover:bg-[#CD9E4B] hover:text-white transition-colors duration-300"
+      style="top: 50%; right: 10px; writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg); border-radius: 50px; padding: 18px 11px; box-shadow: 0 0 12px 0 rgba(0,0,0,0.15); border: 1.5px solid #CD9E4B;"
+      onclick="openEnquireModal()"
+    >
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transform: rotate(90deg);">
+        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+      </svg>
+      ENQUIRE NOW
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         13. MOBILE STICKY BOTTOM BAR (Mobile Only)
+         ───────────────────────────────────────────────────────────── -->
+    <style>
+      @keyframes enquireFloat {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-3px); }
+      }
+      .animate-enquire-icon {
+        animation: enquireFloat 2.2s infinite ease-in-out;
+      }
+      .btn-whatsapp-glow {
+        box-shadow: 0 0 10px rgba(44, 211, 111, 0.5);
+        animation: pulseGlow 2s infinite;
+      }
+      @keyframes pulseGlow {
+        0% { box-shadow: 0 0 0 0 rgba(44, 211, 111, 0.4); }
+        70% { box-shadow: 0 0 0 10px rgba(44, 211, 111, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(44, 211, 111, 0); }
+      }
+    </style>
+    <div class="sticky-bottom-bar fixed bottom-0 left-0 right-0 z-[100] flex md:hidden bg-[#0f172a] items-center justify-between px-3 py-[10px] gap-3 shadow-[0_-4px_20px_rgba(0,0,0,0.15)]">
+      <!-- BIG ENQUIRE BUTTON -->
+      <button
+        id="mobileStickyEnquire"
+        type="button"
+        onclick="openEnquireModal()"
+        class="flex-grow flex items-center justify-center gap-2 py-3 px-4 rounded-full cursor-pointer"
+        style="background: linear-gradient(135deg, #d8be8d 0%, #b89552 100%); color: #13192b; border: none; outline: none; box-shadow: 0 4px 12px rgba(201, 169, 110, 0.2);"
+      >
+        <svg class="w-[18px] h-[18px] sm:w-5 sm:h-5 animate-enquire-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2h-3.5l-2.5 3-2.5-3H6a2 2 0 01-2-2V6z" />
+          <circle cx="8" cy="10.5" r="1" fill="currentColor" stroke="none" />
+          <circle cx="12" cy="10.5" r="1" fill="currentColor" stroke="none" />
+          <circle cx="16" cy="10.5" r="1" fill="currentColor" stroke="none" />
+        </svg>
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.04em; font-family: var(--font-sans); text-transform: uppercase;">ENQUIRE</span>
+      </button>
+
+      <!-- SMALL CONTACT CIRCULAR BUTTONS -->
+      <div class="flex items-center gap-[6px]">
+        <a
+          id="mobileStickyCall"
+          href="tel:+919718344024"
+          class="flex flex-col items-center justify-center w-[51px] h-[51px] rounded-full text-white transition-all shadow-md shrink-0 gap-[2px]"
+          style="background: #1e293b; border: 1px solid rgba(255,255,255,0.1);"
+        >
+          <svg class="w-[18px] h-[18px] animate-phone-ring" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+          </svg>
+          <span style="font-size: 7.5px; font-weight: 700; font-family: var(--font-sans); white-space: nowrap; text-transform: uppercase; letter-spacing: 0.02em; line-height: 1;">CALL US</span>
+        </a>
+
+        <a
+          id="mobileStickyWhatsapp"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex flex-col items-center justify-center w-[51px] h-[51px] rounded-full text-white transition-all shadow-md shrink-0 gap-[2px] btn-whatsapp-glow"
+          style="background: #2cd36f;"
+        >
+          <svg class="w-[18px] h-[18px]" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          <span style="font-size: 7.5px; font-weight: 700; font-family: var(--font-sans); white-space: nowrap; text-transform: uppercase; letter-spacing: 0.02em; line-height: 1;"></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="h-10 lg:hidden"></div>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         14. ENQUIRE MODAL (Exact from EnquireModal.jsx)
+         ───────────────────────────────────────────────────────────── -->
+    <div 
+      id="enquireModal" 
+      class="fixed inset-0 z-[9999] hidden items-center justify-center p-3 sm:p-4" 
+      style="background: rgba(0,0,0,0.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);"
+      onclick="closeEnquireModal()"
+    >
+      <div
+        class="relative w-full max-w-[92vw] sm:w-[440px] h-auto rounded-3xl flex flex-col justify-center items-center p-8 mx-auto"
+        style="background: linear-gradient(160deg, #072B4A 0%, #041E33 55%, #021422 100%); border: 1.5px solid #CD9E4B; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 35px rgba(205, 158, 75, 0.2); animation: slideInRight 0.45s cubic-bezier(0.22,1,0.36,1) forwards;"
+        onclick="event.stopPropagation()"
+      >
+        <!-- Close Button -->
+        <button
+          type="button"
+          onclick="closeEnquireModal()"
+          class="absolute top-4 right-4 z-20 text-black hover:scale-110 transition-all flex items-center justify-center shadow-lg cursor-pointer"
+          style="width: 28px; height: 28px; border-radius: 50%; background: #CD9E4B; border: none;"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+
+        <div class="w-full max-w-[320px] flex flex-col justify-center items-center">
+          
+          <div class="text-center mb-5 flex flex-col items-center">
+            <h3 class="text-xl sm:text-2xl font-bold tracking-wider mb-2 uppercase" style="font-family: var(--font-jost); color: #CD9E4B;">
+              Enquire Now
+            </h3>
+            <p class="text-white text-[13px]" style="font-family: var(--font-sans);">
+              Please enter your details to know more
+            </p>
+          </div>
+
+          <!-- Form Connected to Backend form-integration.js -->
+          <form
+            id="modalForm"
+            class="rs-lead-form transparent-lead-form flex flex-col gap-1 w-full"
+            method="POST"
+            action="/submit-lead"
+            data-endpoint="/submit-lead"
+            novalidate
+            onsubmit="return window.RSLeadSubmit ? RSLeadSubmit(this, event) : true;"
+          >
+            <!-- Hidden inputs -->
+            <input type="hidden" name="form_name" value="Popup Modal" />
+            <input type="hidden" name="recaptcha_token" class="recaptcha_token" />
+            <input type="hidden" name="country" value="india" />
+            <input type="hidden" name="country_code" value="+91" />
+            <input type="hidden" name="utm_source" />
+            <input type="hidden" name="utm_medium" />
+            <input type="hidden" name="utm_campaign" />
+            <input type="hidden" name="utm_term" />
+            <input type="hidden" name="utm_content" />
+            <input type="hidden" name="gclid" />
+            <input type="hidden" name="gbraid" />
+            <input type="hidden" name="wbraid" />
+            <input type="hidden" name="fbclid" />
+            <input type="hidden" name="device" />
+            <input type="hidden" name="referrer" />
+            <input type="hidden" name="Ipaddress" />
+            <input type="hidden" name="landing_page" />
+            <input type="hidden" name="projectId" value="" />
+            <input type="hidden" name="city" value="" />
+            <input type="hidden" name="sheet_name" value="" />
+            <input type="hidden" name="secret" value="" />
+            <input type="hidden" name="projectName" value="" />
+
+            <!-- Honeypot -->
+            <div style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;">
+              <label>Do not fill this field</label>
+              <input type="text" name="website" />
+            </div>
+
+            <input
+              name="fullname"
+              type="text"
+              required
+              placeholder="First Name"
+              pattern="^[A-Za-z\s]+$"
+              class="lead-modal-input"
+            />
+
+            <input
+              name="email"
+              type="email"
+              placeholder="Email Id (optional)"
+              class="lead-modal-input"
+            />
+
+            <input
+              name="phone"
+              type="tel"
+              required
+              pattern="[0-9]{10}"
+              maxlength="10"
+              placeholder="Phone Number"
+              class="lead-modal-input"
+            />
+
+            <!-- Status / Validation message -->
+            <div data-form-message class="text-center font-semibold text-warning" style="font-size: 13px;"></div>
+
+            <button type="submit" class="modal-submit-btn">
+              SUBMIT
+            </button>
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         15. LIGHTBOX MODAL (Image Lightbox with Next / Prev)
+         ───────────────────────────────────────────────────────────── -->
+    <div 
+      id="lightboxModal" 
+      class="fixed inset-0 z-[9999] bg-black/95 backdrop-blur-sm hidden items-center justify-center p-4 md:p-10"
+      onclick="closeLightbox()"
+    >
+      <!-- Close Button -->
+      <button 
+        type="button"
+        class="absolute top-6 right-6 text-white/80 hover:text-white transition-colors z-[10000] p-2 bg-black/40 rounded-full cursor-pointer"
+        onclick="closeLightbox()"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <!-- Left Arrow -->
+      <button 
+        type="button"
+        id="lightboxPrevBtn"
+        class="absolute left-4 md:left-8 text-white/60 hover:text-white transition-colors z-[10000] p-2 bg-black/40 rounded-full cursor-pointer"
+        onclick="prevLightbox(event)"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+
+      <!-- Right Arrow -->
+      <button 
+        type="button"
+        id="lightboxNextBtn"
+        class="absolute right-4 md:right-8 text-white/60 hover:text-white transition-colors z-[10000] p-2 bg-black/40 rounded-full cursor-pointer"
+        onclick="nextLightbox(event)"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <!-- Counter -->
+      <div 
+        id="lightboxCounter"
+        class="absolute top-6 left-6 text-white/70 font-medium tracking-widest text-xs p-2 bg-black/40 rounded"
+        style="font-family: var(--font-jost);"
+      >
+        1 / 6
+      </div>
+
+      <!-- Center Image Content -->
+      <div class="relative w-full max-w-[90vw] max-h-[80vh] flex flex-col items-center justify-center">
+        <img id="lightboxImg" src="" alt="Preview" class="max-w-full max-h-[80vh] object-contain shadow-2xl rounded" onclick="event.stopPropagation()" />
+      </div>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────────────────────
+         INTERACTIVE BEHAVIORAL JAVASCRIPT
+         ───────────────────────────────────────────────────────────── -->
+    <script>
+      // 1. Navbar Behavior: Exact Next.js Navbar.jsx scroll state detection
+      let lastScrollY = window.scrollY;
+      const navEl = document.getElementById("mainNavbar");
+
+      function updateNavState() {
+        const currentScrollY = window.scrollY;
+        if (!navEl) return;
+
+        if (currentScrollY <= 50) {
+          navEl.classList.remove("sticky", "scrolled-up-expanded");
+        } else if (Math.abs(currentScrollY - lastScrollY) > 4) {
+          if (currentScrollY > lastScrollY) {
+            // Scrolling down -> collapse to hanging logo tab
+            navEl.classList.add("sticky");
+            navEl.classList.remove("scrolled-up-expanded");
+          } else {
+            // Scrolling up -> bring back full expanded navbar
+            navEl.classList.remove("sticky");
+            navEl.classList.add("scrolled-up-expanded");
+          }
+        }
+
+        // Dark section detection
+        const darkSections = document.querySelectorAll("#highlights, #location, #developer, .hero-container, footer");
+        let overDarkSection = false;
+        const navY = 80;
+        darkSections.forEach((sec) => {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= navY && rect.bottom >= navY) {
+            overDarkSection = true;
+          }
+        });
+        if (overDarkSection) {
+          navEl.classList.add("nav-over-dark");
+          navEl.classList.remove("nav-over-light");
+        } else {
+          navEl.classList.add("nav-over-light");
+          navEl.classList.remove("nav-over-dark");
+        }
+
+        lastScrollY = currentScrollY;
+      }
+
+      window.addEventListener("scroll", updateNavState, { passive: true });
+      updateNavState();
+
+      // Mobile Menu Trigger & Popup
+      const mobTrigger = document.getElementById("mobNavTrigger");
+      const popupMenu = document.getElementById("popupMenu");
+      const popupClose = document.getElementById("popupClose");
+      const popupOverlay = document.getElementById("popupOverlay");
+
+      if (mobTrigger && popupMenu) {
+        mobTrigger.addEventListener("click", () => popupMenu.classList.add("open"));
+      }
+      if (popupClose && popupMenu) {
+        popupClose.addEventListener("click", () => popupMenu.classList.remove("open"));
+      }
+      if (popupOverlay && popupMenu) {
+        popupOverlay.addEventListener("click", () => popupMenu.classList.remove("open"));
+      }
+      document.querySelectorAll(".popup-link").forEach((link) => {
+        link.addEventListener("click", () => popupMenu?.classList.remove("open"));
+      });
+
+      // 2. Hero Slider 2-Slide Crossfade (Every 4s)
+      let heroSlideIndex = 0;
+      const slide0 = document.getElementById("heroSlide0");
+      const slide1 = document.getElementById("heroSlide1");
+
+      setInterval(() => {
+        heroSlideIndex = 1 - heroSlideIndex;
+        if (heroSlideIndex === 0) {
+          slide0?.classList.add("active");
+          slide1?.classList.remove("active");
+        } else {
+          slide1?.classList.add("active");
+          slide0?.classList.remove("active");
+        }
+      }, 4000);
+
+      // 3. Overview Read More / Read Less Toggle (7-line clamp)
+      function toggleOverviewReadMore() {
+        const descEl = document.querySelector("#overview .overview-desc");
+        const btnText = document.getElementById("overviewToggleBtnText");
+        const btnIcon = document.getElementById("overviewToggleBtnIcon");
+        if (descEl && btnText && btnIcon) {
+          if (descEl.dataset.clamped !== "false") {
+            descEl.style.display = "block";
+            descEl.style.webkitLineClamp = "unset";
+            descEl.style.overflow = "visible";
+            descEl.dataset.clamped = "false";
+            btnText.textContent = "Read Less";
+            btnIcon.classList.add("rotate-180");
+          } else {
+            descEl.style.display = "-webkit-box";
+            descEl.style.webkitLineClamp = "7";
+            descEl.style.webkitBoxOrient = "vertical";
+            descEl.style.overflow = "hidden";
+            descEl.dataset.clamped = "true";
+            btnText.textContent = "Read More";
+            btnIcon.classList.remove("rotate-180");
+          }
+        }
+      }
+
+      // 4. Amenities Sliding Carousel (Seamless Endless Loop)
+      let currentAmenityIndex = 0;
+      let isAmenityTransitioning = false;
+      const amenitiesTrack = document.getElementById("amenitiesSlideTrack");
+      var totalAmenityCards = 6;
+
+      function setAmenitiesTrackPosition(idx, animate) {
+        if (!amenitiesTrack) return;
+        amenitiesTrack.style.transition = animate ? "transform 0.7s ease-in-out" : "none";
+        amenitiesTrack.style.transform = `translateX(calc(-${idx} * (var(--slide-w) + 16px)))`;
+      }
+
+      function updateAmenityProgress() {
+        const activeIdx = ((currentAmenityIndex % totalAmenityCards) + totalAmenityCards) % totalAmenityCards;
+        document.querySelectorAll(".amenity-progress-bar").forEach((bar, idx) => {
+          if ((idx % totalAmenityCards) === activeIdx) {
+            bar.style.width = "100%";
+            bar.style.animation = "none";
+            void bar.offsetWidth;
+            bar.style.animation = "progressLine 4s linear forwards";
+          } else {
+            bar.style.width = "0%";
+            bar.style.animation = "none";
+          }
+        });
+      }
+
+      function slideAmenities(direction) {
+        if (!amenitiesTrack || isAmenityTransitioning) return;
+
+        if (direction < 0 && currentAmenityIndex <= 0) {
+          currentAmenityIndex = totalAmenityCards;
+          setAmenitiesTrackPosition(currentAmenityIndex, false);
+          void amenitiesTrack.offsetWidth;
+        }
+
+        currentAmenityIndex += direction;
+        isAmenityTransitioning = true;
+        setAmenitiesTrackPosition(currentAmenityIndex, true);
+        updateAmenityProgress();
+
+        setTimeout(() => {
+          if (currentAmenityIndex >= totalAmenityCards) {
+            currentAmenityIndex = 0;
+            setAmenitiesTrackPosition(0, false);
+          }
+          isAmenityTransitioning = false;
+        }, 720);
+      }
+
+      setInterval(() => slideAmenities(1), 4000);
+
+      // 5. Master Plan & Floor Plan Tab Switcher
+      function switchPlanTab(tab) {
+        const masterBtn = document.getElementById("tabBtnMaster");
+        const floorBtn = document.getElementById("tabBtnFloor");
+        const masterContent = document.getElementById("planContentMaster");
+        const floorContent = document.getElementById("planContentFloor");
+
+        if (tab === "master") {
+          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-[#072B4A] text-white";
+          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-transparent text-[#072B4A]";
+          if (masterContent) masterContent.style.display = "block";
+          if (floorContent) floorContent.style.display = "none";
+        } else {
+          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-[#072B4A] text-white";
+          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-transparent text-[#072B4A]";
+          if (masterContent) masterContent.style.display = "none";
+          if (floorContent) floorContent.style.display = "block";
+        }
+      }
+
+      // 6. Lightbox Data & Controller
+      var galleryData = [];
+
+      var amenityData = [];
+
+      let currentLightboxList = galleryData;
+      let currentLightboxIdx = 0;
+
+      function updateLightboxView() {
+        const img = document.getElementById("lightboxImg");
+        const counter = document.getElementById("lightboxCounter");
+        if (img && currentLightboxList[currentLightboxIdx]) {
+          const item = currentLightboxList[currentLightboxIdx];
+          img.src = item.src;
+          if (counter) counter.textContent = `${currentLightboxIdx + 1} / ${currentLightboxList.length}`;
+        }
+      }
+
+      function openLightbox(idx) {
+        currentLightboxList = galleryData;
+        currentLightboxIdx = idx;
+        const modal = document.getElementById("lightboxModal");
+        if (modal) {
+          updateLightboxView();
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        }
+      }
+
+      function openAmenitiesLightbox(idx) {
+        currentLightboxList = amenityData;
+        currentLightboxIdx = idx;
+        const modal = document.getElementById("lightboxModal");
+        if (modal) {
+          updateLightboxView();
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        }
+      }
+
+      function openPlanLightbox(src, title) {
+        currentLightboxList = [{ src: src, title: title }];
+        currentLightboxIdx = 0;
+        const modal = document.getElementById("lightboxModal");
+        if (modal) {
+          updateLightboxView();
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        }
+      }
+
+      function nextLightbox(e) {
+        if (e) e.stopPropagation();
+        currentLightboxIdx = (currentLightboxIdx + 1) % currentLightboxList.length;
+        updateLightboxView();
+      }
+
+      function prevLightbox(e) {
+        if (e) e.stopPropagation();
+        currentLightboxIdx = (currentLightboxIdx - 1 + currentLightboxList.length) % currentLightboxList.length;
+        updateLightboxView();
+      }
+
+      function closeLightbox() {
+        const modal = document.getElementById("lightboxModal");
+        if (modal) {
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+        }
+      }
+
+      // 7. Enquire Modal Controller
+      function openEnquireModal() {
+        const modal = document.getElementById("enquireModal");
+        if (modal) {
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+          document.body.style.overflow = "hidden";
+        }
+      }
+
+      function closeEnquireModal() {
+        const modal = document.getElementById("enquireModal");
+        if (modal) {
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+          document.body.style.overflow = "";
+        }
+      }
+
+      // Keyboard navigation (Escape key closes modals)
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeLightbox();
+          closeEnquireModal();
+        } else if (e.key === "ArrowRight") {
+          const modal = document.getElementById("lightboxModal");
+          if (modal && !modal.classList.contains("hidden")) nextLightbox();
+        } else if (e.key === "ArrowLeft") {
+          const modal = document.getElementById("lightboxModal");
+          if (modal && !modal.classList.contains("hidden")) prevLightbox();
+        }
+      });
+
+      // Auto-Trigger Enquire Modal after 15s if not submitted
+      setTimeout(() => {
+        if (!localStorage.getItem("_lsub_done")) {
+          openEnquireModal();
+        }
+      }, 15000);
+    </script>
+
+    <!-- AOS JS Initialization -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        if (typeof AOS !== "undefined") {
+          AOS.init({ duration: 700, once: false, offset: 60, easing: "ease-out-cubic", mirror: true });
+        }
+      });
+    </script>
+
+    <!-- Dynamic Section Render Scripts (Preserving JS bindings) -->
+    <script src="js/sections/hero.js?v=3.0"></script>
+    <script src="js/sections/about.js?v=3.0"></script>
+    <script src="js/sections/highlights.js?v=3.0"></script>
+    <script src="js/sections/pricing.js?v=3.0"></script>
+    <script src="js/sections/floorplan.js?v=3.0"></script>
+    <script src="js/sections/amenities.js?v=3.0"></script>
+    <script src="js/sections/gallery.js?v=3.0"></script>
+    <script src="js/sections/location.js?v=3.0"></script>
+    <script src="js/sections/developer.js?v=3.0"></script>
+    <script src="js/sections/footer.js?v=3.0"></script>
+
+    <!-- Backend Form Integration Script (100% Intact & Untouched) -->
+    <script src="dataLayer.js?v=1.0"></script>
+    <script src="form-integration.js?v=3.0"></script>
+    <script>
+      if (window.autoPopulateTrackingForms) {
+        window.autoPopulateTrackingForms();
+      }
+      if (window.applyProjectConfig) {
+        window.applyProjectConfig();
+      }
+    </script>
+  </body>
+</html>

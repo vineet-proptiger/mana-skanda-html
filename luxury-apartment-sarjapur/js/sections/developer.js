@@ -6,7 +6,7 @@
 
 window.DEVELOPER_DATA = {
   sectionHeading: "About the Developer  ",
-  title: "Mana Skanda",
+  title: "Mana Group",
   description: "The Right Life is a premier residential development by Mana Skanda. Located in Sarjapur Road, Bangalore East, it is built across a wide, master-planned area. Known for creating homes designed with love and foresight, Mana Skanda ensures every space resonates with warmth, luxury, and world-class craftsmanship. Our commitment to excellence is exemplified in projects approved by Karnataka RERA, offering families a tranquil lifestyle where schools, IT centers, and modern urban conveniences are merely a whisper away.",
   bgImage: "images/developer/dev.webp",
   cardHeading: "Book Site Visit Today",

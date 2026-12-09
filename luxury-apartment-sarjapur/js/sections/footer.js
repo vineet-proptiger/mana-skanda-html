@@ -8,7 +8,7 @@ window.FOOTER_DATA = {
   logo: "images/logo/Logo.png",
   bgImage: "images/footer/footer.webp",
   title: "Mana The Right Life",
-  subtitle: "2 & 4 BHK Luxury Residences — Sarjapur Road, Bangalore East",
+  subtitle: "2,3 & 4 BHK Luxury Residences — Sarjapur Road, Bangalore East",
   description:
     "The Right Life is a prestigious residential development of Mana Skanda in Sarjapur Road, Bangalore East, built across a wide master-planned area. Along with bespoke conveniences and world-class amenities, these luxury apartments render maximum comfort and privacy.",
   reraLabel: "RERA No :",

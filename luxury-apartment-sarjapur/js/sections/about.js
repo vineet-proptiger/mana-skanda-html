@@ -6,17 +6,17 @@
 
 window.ABOUT_DATA = {
   // Heading
-  title: " Mana The Right Life",
+  title: " Mana Beach Province",
   subtitle: "Bengaluru's Largest 100 Acres Child-Centric Township",
 
   // Content
-  leadText: "Mana The Right Life is a prestigious residential development by Mana Skanda, thoughtfully designed around the needs of growing families. Located on Sarjapur-Varthur Road in Bangalore East, this expansive, master-planned township brings together child-centric living, abundant open spaces, thoughtfully designed amenities, and world-class craftsmanship.",
-  expandedText: "Built with love and foresight, every home at The Right Life is designed to create a nurturing environment where children can learn, explore, play, and grow while families enjoy a refined and peaceful lifestyle. From thoughtfully planned spaces to enriching experiences, every detail reflects Mana Skanda’s commitment to creating homes that truly put family and childhood at the heart of everyday living. Offering luxurious 2 & 4 BHK homes, The Right Life provides the perfect balance of tranquillity and connectivity, with reputed schools, major technology hubs, healthcare, and everyday conveniences within easy reach.",
+  leadText: "Mana The Right Life is a prestigious residential development by NeoBuild Developer, thoughtfully designed around the needs of growing families. Located on Sarjapur-Varthur Road in Bangalore East, this expansive, master-planned township brings together child-centric living, abundant open spaces, thoughtfully designed amenities, and world-class craftsmanship.",
+  expandedText: "Built with love and foresight, every home at The Right Life is designed to create a nurturing environment where children can learn, explore, play, and grow while families enjoy a refined and peaceful lifestyle. From thoughtfully planned spaces to enriching experiences, every detail reflects Mana Skanda’s commitment to creating homes that truly put family and childhood at the heart of everyday living. Offering luxurious 2,3 & 4 BHK homes, The Right Life provides the perfect balance of tranquillity and connectivity, with reputed schools, major technology hubs, healthcare, and everyday conveniences within easy reach.",
 
   stats: [
     { value: "New Launch", label: "PROJECT STATUS", icon: "badge" },
     { value: "100 Acres", label: "TOWNSHIP AREA", icon: "map" },
-    { value: "2 & 4 BHK", label: "CONFIGURATIONS", icon: "home" },
+    { value: "2,3 & 4 BHK", label: "CONFIGURATIONS", icon: "home" },
     { value: "G+32 Tower", label: "RESIDENTIAL", icon: "building" }
   ],
   image: "images/about/about.webp"

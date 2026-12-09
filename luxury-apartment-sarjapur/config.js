@@ -16,7 +16,7 @@ window.THEME_COLORS = {
 // 2. Backend API & Google Sheet Settings
 // ===============================================================
 window.PROJECT_ID = "3422727";
-window.PROJECT_NAME = "Mana Skanda The Right Life";
+window.PROJECT_NAME = "Mana Beach Themed Residences";
 window.CITY_ID = "1";
 window.CITY_DISPLAY = "Bangalore";
 window.CITY_SLUG = "Bangalore";

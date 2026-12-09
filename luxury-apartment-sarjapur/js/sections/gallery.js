@@ -6,43 +6,42 @@
 
 window.GALLERY_DATA = {
   title: "A Life That Awaits For You",
-  featuredBadge: "Featured Residence",
   images: [
     {
       src: "images/gallery/g1.webp",
       title: "Sunset View of Residential Towers",
       label: "Sunset View of Residential Towers",
-      desc: "A stunning view of the high-rise luxury towers against a beautiful sunset sky, surrounded by lush green landscapes."
+      desc: ""
     },
     {
       src: "images/gallery/g2.webp",
       title: "Illuminated Towers at Dusk",
       label: "Illuminated Towers at Dusk",
-      desc: "The magnificent architectural towers glowing with warm lights at dusk, showcasing the premium residential lifestyle."
+      desc: ""
     },
     {
       src: "images/gallery/g3.webp",
       title: "Majestic Residential Towers Elevation",
       label: "Majestic Residential Towers Elevation",
-      desc: "Signature contemporary high-rises standing gracefully against open skies, integrated seamlessly with lush podium gardens."
+      desc: ""
     },
     {
       src: "images/gallery/g4.webp",
       title: "Aerial Masterplan & Nature Reserve View",
       label: "Aerial Masterplan & Nature Reserve View",
-      desc: "A sweeping bird’s-eye perspective illustrating the sprawling luxury township surrounded by deep green reserves and tranquil lakes."
+      desc: ""
     },
     {
       src: "images/gallery/g5.webp",
       title: "Lakeside Aerial View",
       label: "Lakeside Aerial View",
-      desc: "A sweeping bird’s-eye perspective illustrating the luxury residential towers situated right next to the tranquil central lake."
+      desc: ""
     },
     {
       src: "images/gallery/g6.webp",
       title: "Panoramic Waterfront & Towers Skyline",
       label: "Panoramic Waterfront & Towers Skyline",
-      desc: "A breathtaking reflection of luxury residential skyscrapers across the peaceful central lake surrounded by lush green landscapes."
+      desc: ""
     }
   ]
 };
@@ -81,10 +80,7 @@ window.renderGallerySection = function () {
         <div class="col-span-8 row-span-2 relative rounded-2xl overflow-hidden cursor-pointer group shadow-md hover:shadow-2xl transition-all duration-500 bg-gray-100" style="min-height: 484px;" onclick="openLightbox(0)">
           <img src="${first.src}" alt="${first.title}" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-between p-6 sm:p-8">
-            <div class="flex items-center justify-between">
-              <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-white text-[11px] font-extrabold uppercase tracking-wider border border-white/30 shadow-sm">
-                <span class="text-yellow-400">✨</span> ${data.featuredBadge || "Featured Residence"}
-              </span>
+            <div class="flex items-center justify-end">
               <span class="w-10 h-10 rounded-full bg-black/40 backdrop-blur-md border border-white/20 flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
               </span>

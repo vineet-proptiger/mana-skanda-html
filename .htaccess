@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Internally serve the HTML file
+RewriteCond %{REQUEST_URI} ^/luxury-apartment-sarjapur/?$
+RewriteRule ^luxury-apartment-sarjapur/?$ /luxury-apartment-sarjapur.html [END]
